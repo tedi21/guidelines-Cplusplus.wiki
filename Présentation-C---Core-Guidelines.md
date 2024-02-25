@@ -1,0 +1,1 @@
+# Présentation C++ Core Guidelines
