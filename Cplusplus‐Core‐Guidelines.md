@@ -30,15 +30,15 @@
   * Structure 
 
     Les règles suivent la structure suivante :
-        * Une référence de règle 
-        * Le titre de la règle
-        * Reason : La raison expliquant la règle
-        * Example : Un exemple de code mettant en œuvre la règle
-        * Alternative : Une alternative aux mauvaises pratiques
-        * Exception : Les exceptions à la règle
-        * Enforcement : indiquant les astuces pour vérifier la règle automatiquement
-        * See also : Les renvois vers d'autres règles
-        * Note : Les remarques supplémentaires
-        * Discussion : Remarques ou exemples supplémentaires 
+    * Une référence de règle 
+    * Le titre de la règle
+    * Reason : La raison expliquant la règle
+    * Example : Un exemple de code mettant en œuvre la règle
+    * Alternative : Une alternative aux mauvaises pratiques
+    * Exception : Les exceptions à la règle
+    * Enforcement : indiquant les astuces pour vérifier la règle automatiquement
+    * See also : Les renvois vers d'autres règles
+    * Note : Les remarques supplémentaires
+    * Discussion : Remarques ou exemples supplémentaires 
     
   * Sections
