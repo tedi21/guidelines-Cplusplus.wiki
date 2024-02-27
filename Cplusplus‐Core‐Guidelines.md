@@ -36,9 +36,33 @@
     * Example : Un exemple de code mettant en œuvre la règle
     * Alternative : Une alternative aux mauvaises pratiques
     * Exception : Les exceptions à la règle
-    * Enforcement : indiquant les astuces pour vérifier la règle automatiquement
+    * Enforcement : Les moyens pour vérifier la règle automatiquement
     * See also : Les renvois vers d'autres règles
     * Note : Les remarques supplémentaires
     * Discussion : Remarques ou exemples supplémentaires 
     
   * Sections
+    * Introduction
+    * Philosophy
+    * Interfaces
+    * Functions
+    * Classes and class hierarchies
+    * Enumerations
+    * Resource management
+    * Expressions and statements
+    * Performance
+    * Concurrency
+    * Error handling
+    * Constants and immutabilility
+    * Templates and generic programming
+    * C-style programming
+    * Source files
+    * The Standard Library
+    * Architectural ideas
+    * Non-rules and myths
+    * References
+    * Profiles
+    * Guideline support library
+    * Naming and layout
+
+## Philosophy
