@@ -66,3 +66,47 @@
     * Naming and layout
 
 ## Philosophy
+
+ * Style de codage 
+
+    * Conservez les règles de style définies.
+    * Utilisez un nommage expressif. (alias de type ; nommage précis, homogène et sans faute d'orthographe)
+    * Limitez le nombre d'argument.
+    * Principe "Explicit is better than implicit"
+
+ * Standard ISO C++
+
+   * Ne mixez pas le C et le C++. 
+   * Utilisez au maximum la librairie Standard Template Library (STL). 
+
+ * Sécurité des types
+
+   * Evitez les casts, les unions.
+   * Utilisez les conteneurs de la STL. 
+   * Utilisez la généricité.
+   * Utilisez les références.
+
+ * Programmation défensive
+  
+   * Vérifiez les données (domaine de définition, format, checksum). 
+   * Verifiez les pointeurs (nullptr). 
+   * Encapsulez les objets dangereux (pointeurs, objets système) / les algorithmes bas niveau (c, asm). 
+   * Initialisez les données ({}-initializer). 
+   * Préférez la déclaration des données immutables (const, constexpr).
+   * Principe DRY (Don't Repeat Yourself) 
+
+## Interfaces
+
+Les interfaces sont probablement l’aspect le plus important de l’organisation du code. Une interface définit un contrat entre un fournisseur de service et un utilisateur de service.
+
+ * Isolation du code
+
+   * Evitez les variables globales non const.
+   * Evitez les singletons.
+
+ * Librairie ABI
+
+    ABI signifie « Application Binary Interface ». Elle constitue l’interface entre deux programmes binaires. Pour des considérations de maintenabilité, une ABI doit être stable. En effet, la modification d’une dépendance ne doit pas entraîner la recompilation de l’intégralité du programme. Afin d’arriver à cette objectif, il est nécessaire de fournir une interface avec un couplage faible, séparant l’interface
+accessible au client et son implémentation. Il existe deux modèles de conception :
+   * Pimpl idiom
+   * Dual inheritance
