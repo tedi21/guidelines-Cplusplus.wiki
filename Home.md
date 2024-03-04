@@ -4,4 +4,6 @@ Bienvenue dans le wiki guidelines-Cplusplus !
  * Utilisation de clang-tidy
  * Utilisation de clang-format
  * Automatisation de clang-tidy et clang-format avec CMake
+
+
 -- * outils de visualisation de l'évolution des métriques
