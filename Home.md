@@ -6,4 +6,4 @@ Bienvenue dans le wiki guidelines-Cplusplus !
  * Automatisation de clang-tidy et clang-format avec CMake
 
 
--- * outils de visualisation de l'évolution des métriques
+-- * outils de visualisation de l'évolution des métriques (codeChecker)
