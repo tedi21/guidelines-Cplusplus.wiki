@@ -85,6 +85,7 @@
    * Utilisez les conteneurs de la STL. 
    * Utilisez la généricité.
    * Utilisez les références.
+   * Utilisez les mots-clés de spécification des types et des fonctions.
 
  * Programmation défensive
   
@@ -97,16 +98,28 @@
 
 ## Interfaces
 
-Les interfaces sont probablement l’aspect le plus important de l’organisation du code. Une interface définit un contrat entre un fournisseur de service et un utilisateur de service.
+Les interfaces sont probablement l’aspect le plus important de l’organisation du code. Une interface définit un contrat entre un fournisseur de service et un utilisateur de service. On retrouve dans cette partie, les bonnes pratiques concernant les notions :
+ * d'isolation du code
+ * de librairie ABI
 
- * Isolation du code
+## Fonctions
 
-   * Evitez les variables globales non const.
-   * Evitez les singletons.
+Les bonnes pratiques concernant les fonctions sont listés dans cette partie. Cette partie rappelle que le C++ a des règles bien définies en terme d'écriture de fonction : 
+ * Définition d'une fonction 
+ * Passage d'arguments et sémantiques de possession
 
- * Librairie ABI
+## Classes 
 
-    ABI signifie « Application Binary Interface ». Elle constitue l’interface entre deux programmes binaires. Pour des considérations de maintenabilité, une ABI doit être stable. En effet, la modification d’une dépendance ne doit pas entraîner la recompilation de l’intégralité du programme. Afin d’arriver à cette objectif, il est nécessaire de fournir une interface avec un couplage faible, séparant l’interface
-accessible au client et son implémentation. Il existe deux modèles de conception :
-   * Pimpl idiom
-   * Dual inheritance
+Les bonnes pratiques de cette partie définissent les règles fondamentales de définition d'une classe et par extension, de typage fort. Par conséquent, cette partie les concepts de : 
+ * Type régulier
+ * Rule of zéro
+ * Rule of six
+ * Hierarchie de classes
+
+## Instructions
+
+Cette partie est dédiée à toutes les règles d'analyse statique reconnues et pour la plupart implémentée de manière automatique par les outils d'analyse statique. On retrouve ici les règles MISRA de manière plus complète car les C++ Core guidelines évoluent avec la norme du langage alors que MISRA:2008 ne se rèfère qu'à la norme 98 et MISRA:2023 ne se réfère qu'à la norme 17.
+
+
+
+
