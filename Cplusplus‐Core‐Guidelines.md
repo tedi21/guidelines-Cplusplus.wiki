@@ -110,7 +110,7 @@ Les bonnes pratiques concernant les fonctions sont listés dans cette partie. Ce
 
 ## Classes 
 
-Les bonnes pratiques de cette partie définissent les règles fondamentales de définition d'une classe et par extension, de typage fort. Par conséquent, cette partie les concepts de : 
+Les bonnes pratiques de cette partie définissent les règles fondamentales de définition d'une classe et par extension, de typage fort. Par conséquent, cette partie décrit les concepts de : 
  * Type régulier
  * Rule of zéro
  * Rule of six
@@ -120,6 +120,23 @@ Les bonnes pratiques de cette partie définissent les règles fondamentales de d
 
 Cette partie est dédiée à toutes les règles d'analyse statique reconnues et pour la plupart implémentée de manière automatique par les outils d'analyse statique. On retrouve ici les règles MISRA de manière plus complète car les C++ Core guidelines évoluent avec la norme du langage alors que MISRA:2008 ne se rèfère qu'à la norme 98 et MISRA:2023 ne se réfère qu'à la norme 17.
 
+## Gestion des ressources
 
+Une ressource est un objet système qui est limitée en quantité ou qui doit être protégée. Une ressource est, par exemple, un objet relatif : 
+  * à la mémoire 
+  * au socket
+  * au processus 
+  * au thread 
 
+Le C++ propose des concepts pour la manipulation de ressources : 
+  * le principe RAII (Resource Acquisition Is Initialization)
+  * Smart pointers
+
+## Gestion des erreurs
+
+Dans cette partie, les C++ Core Guidelines indiquent les bonnes pratiques de conception pour la gestion des erreurs au travers des exceptions et des codes d'erreurs. On retrouve également les règles de bonne utilisation des exceptions et des codes d'erreurs.
+
+## Concurrence
+
+ 
 
