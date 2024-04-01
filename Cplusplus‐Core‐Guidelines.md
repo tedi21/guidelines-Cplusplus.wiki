@@ -128,7 +128,7 @@ Une ressource est un objet système qui est limitée en quantité ou qui doit ê
   * au processus 
   * au thread 
 
-Le C++ propose des concepts pour la manipulation de ressources : 
+Le C++ propose des concepts pour la manipulation de ressources. Ces concepts sont détaillés dans les C++ Core Guidelines : 
   * le principe RAII (Resource Acquisition Is Initialization)
   * Smart pointers
 
@@ -138,10 +138,27 @@ Dans cette partie, les C++ Core Guidelines indiquent les bonnes pratiques de con
 
 ## Template
 
+Les bonnes pratiques reviennent sur le bon usage des templates :
+  * Utilisez les templates pour élever le niveau d’abstraction du code.
+  * Utilisez les templates pour généraliser des algorithmes avec plusieurs types de données.
+  * Utilisez les templates en complément des patrons de conception POO.
+
+Cette partie fournit aussi les règles de conception de classes et de fonctions template :
+  * Passez des objets fonctions pour généraliser les algorithmes.
+  * Imposez des paramètres de type régulier ou semi-régulier.
+  * Utilisez les concepts pour définir sémantiquement la généralisation.
+  * Utilisez correctement le principe de programmation SFINAE (« Substitution Failure Is Not An Error »).
+  * Organisez vos classes template en séparant les paramètres template et les paramètres non template.
+  * Utilisez les fonctions « constexpr » pour définir des expressions évaluées à la compilation.
 
 ## Concurrence
 
+Cette partie couvre les bonnes pratiques pour l’exécution de code dans un environnement multi-thread : 
+ * Elle définit la distinction entre parallélisme et concurrence. 
+ * Elle indique les règles de partage de données. 
+ * Elle détaille les règles de bonne utilisation des fonctions et des classes de la STL relatifs à la programmation multi-thread.
 
 ## Performance
- 
+
+Les C++ Core Guidelines insistent sur les avertissements liés aux optimisations prématurées. Cette partie décrit les règles simples à mettre en place pour conserver son code optimisé.
 
