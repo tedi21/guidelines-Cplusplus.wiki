@@ -136,7 +136,12 @@ Le C++ propose des concepts pour la manipulation de ressources :
 
 Dans cette partie, les C++ Core Guidelines indiquent les bonnes pratiques de conception pour la gestion des erreurs au travers des exceptions et des codes d'erreurs. On retrouve également les règles de bonne utilisation des exceptions et des codes d'erreurs.
 
+## Template
+
+
 ## Concurrence
 
+
+## Performance
  
 
